@@ -1,0 +1,17 @@
+{
+  "name": "estadis_arb",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Itusil",
+  "license": "ISC",
+  "dependencies": {
+    "lodash": "^4.17.21",
+    "puppeteer": "^21.2.1",
+    "puppeteer-extra": "^3.3.6"
+  }
+}
