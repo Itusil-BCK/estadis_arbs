@@ -13,7 +13,7 @@ export let sacarPartidos = async function () {
 
 const extraerDatos = async function () {
   try {
-    const url = "https://web.ctagipuzkoa.com/Inicio/Jornada";
+    const url = "https://intranet.ctagipuzkoa.com/Inicio/JornadaActual"
 
     const browser = await puppeteer.launch({
       headless: true,
